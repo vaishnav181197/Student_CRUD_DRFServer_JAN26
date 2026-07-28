@@ -131,5 +131,6 @@ STATIC_URL = 'static/'
 
 #CORS config
 CORS_ALLOWED_ORIGINS=[
-    "http://localhost:5173"
+    "http://localhost:5173",
+    "https://student-crud-react-fe-jan-26.vercel.app"
 ]
