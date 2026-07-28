@@ -18,6 +18,8 @@ from django.contrib import admin
 from django.urls import path
 from api.views import StudentViewSet
 from rest_framework.routers import DefaultRouter
+from django.conf import settings
+from django.conf.urls.static import static
 
 routes=DefaultRouter()
 
@@ -25,4 +27,4 @@ routes.register("student",StudentViewSet,basename="student")
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-]+routes.urls
+] + routes.urls + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
